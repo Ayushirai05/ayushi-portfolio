@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayushi Rai | UI/UX Designer & AI Developer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">Ayushi Rai</div>
+        <nav>
+            <a href="#hero" class="nav-link">Home</a>
+            <a href="#about" class="nav-link">About & Skills</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+    </header>
+
+    <section id="hero" class="hero-section full-screen-section">
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+            <h1>Ayushi Rai</h1>
+            <p class="tagline">Crafting engaging digital experiences with intuitive design.</p>
+            <div class="hero-buttons">
+                <a href="assets/resume.pdf" download class="btn primary-btn">
+                    <i class="fas fa-file-download"></i> Download Resume
+                </a>
+                <a href="#projects" class="btn secondary-btn scroll-link">
+                    <i class="fas fa-desktop"></i> View Projects
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="content-section">
+        <h2 data-aos="fade-right">About Me & Skills</h2>
+        <div class="about-content">
+            <p data-aos="fade-up" data-aos-delay="100">
+                Creative and detail-oriented engineering student specializing in **AI, ML, and Web Development**. Hands-on experience in **HTML, CSS, JavaScript, React, Flask, and MySQL**. Passionate about bridging the gap between cutting-edge technology and beautiful, clean, responsive, and user-centric interfaces. I thrive on solving complex problems with elegant and efficient code.
+            </p>
+        </div>
+
+        <div class="skills-grid">
+            <div class="skill-card" data-aos="flip-up" data-aos-delay="200">
+                <i class="fab fa-html5 skill-icon"></i>
+                <h3 class="skill-title">HTML</h3>
+                <p class="skill-desc">Semantic, accessible structure</p>
+            </div>
+            <div class="skill-card" data-aos="flip-up" data-aos-delay="300">
+                <i class="fab fa-css3-alt skill-icon"></i>
+                <h3 class="skill-title">CSS</h3>
+                <p class="skill-desc">Modern layouts & animations</p>
+            </div>
+            <div class="skill-card" data-aos="flip-up" data-aos-delay="400">
+                <i class="fab fa-js skill-icon"></i>
+                <h3 class="skill-title">JavaScript</h3>
+                <p class="skill-desc">DOM manipulation, ES6+</p>
+            </div>
+            <div class="skill-card" data-aos="flip-up" data-aos-delay="500">
+                <i class="fab fa-react skill-icon"></i>
+                <h3 class="skill-title">React.js</h3>
+                <p class="skill-desc">Component-based development</p>
+            </div>
+            <div class="skill-card" data-aos="flip-up" data-aos-delay="600">
+                <i class="fas fa-wind skill-icon"></i>
+                <h3 class="skill-title">Tailwind CSS</h3>
+                <p class="skill-desc">Utility-first styling</p>
+            </div>
+            <div class="skill-card" data-aos="flip-up" data-aos-delay="700">
+                <i class="fas fa-server skill-icon"></i>
+                <h3 class="skill-title">Flask</h3>
+                <p class="skill-desc">Python Backend/APIs</p>
+            </div>
+            <div class="skill-card" data-aos="flip-up" data-aos-delay="800">
+                <i class="fas fa-palette skill-icon"></i>
+                <h3 class="skill-title">Figma/Canva</h3>
+                <p class="skill-desc">Prototyping & Visual Design</p>
+            </div>
+            <div class="skill-card" data-aos="flip-up" data-aos-delay="900">
+                <i class="fas fa-drafting-compass skill-icon"></i>
+                <h3 class="skill-title">UI/UX Design</h3>
+                <p class="skill-desc">User-centric methodology</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="content-section white-bg">
+        <h2 data-aos="fade-left">My Creative Projects</h2>
+        <div class="projects-grid">
+            
+            <div class="project-card" data-aos="fade-up">
+                <img src="assets/images/chaloexplore/1.png" alt="Chalo Explore Screenshot" class="project-img">
+                <div class="project-info">
+                    <h3>Chalo Explore</h3>
+                    <p>Full-stack travel planning website with trip filters, hotel listings, and dynamic cost prediction.</p>
+                    <div class="tech-tags">
+                        <span class="tag tag-flask">Flask</span>
+                        <span class="tag tag-mysql">MySQL</span>
+                        <span class="tag tag-js">JavaScript</span>
+                    </div>
+                    <div class="project-actions-row">
+                        <button class="view-project-btn" data-project="chaloexplore">View Details</button>
+                        <a href="https://github.com/Ayushirai05/chaloexplore" target="_blank" class="project-detail-link">
+                            <i class="fab fa-github"></i> Project Link
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+                <img src="assets/images/bioorbit/1.png" alt="BioOrbit Screenshot" class="project-img">
+                <div class="project-info">
+                    <h3>BioOrbit</h3>
+                    <p>AI-powered NASA Space Bioscience dashboard focusing on data visualization and analysis.</p>
+                    <div class="tech-tags">
+                        <span class="tag tag-react">React.js</span>
+                        <span class="tag tag-flask">Flask</span>
+                        <span class="tag tag-tailwind">Tailwind CSS</span>
+                    </div>
+                    <div class="project-actions-row">
+                        <button class="view-project-btn" data-project="bioorbit">View Details</button>
+                        <a href="https://github.com/Ayushirai05/bioorbit" target="_blank" class="project-detail-link">
+                            <i class="fab fa-github"></i> Project Link
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+                <img src="assets/images/bharatshield/1.png" alt="BharatShield Screenshot" class="project-img">
+                <div class="project-info">
+                    <h3>BharatShield</h3>
+                    <p>Anti-India Campaign Detector built for CyberShield Hackathon using advanced NLP/OCR.</p>
+                    <div class="tech-tags">
+                        <span class="tag tag-react">React.js</span>
+                        <span class="tag tag-node">Node.js</span>
+                        <span class="tag tag-ai">OCR/NLP</span>
+                    </div>
+                    <div class="project-actions-row">
+                        <button class="view-project-btn" data-project="bharatshield">View Details</button>
+                        <a href="https://github.com/Ayushirai05/bharatshield" target="_blank" class="project-detail-link">
+                            <i class="fab fa-github"></i> Project Link
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+                <img src="assets/images/pglife/1.png" alt="PG Life Screenshot" class="project-img">
+                <div class="project-info">
+                    <h3>PG Life</h3>
+                    <p>Responsive front-end web portal for student accommodation and property listings.</p>
+                    <div class="tech-tags">
+                        <span class="tag tag-html">HTML</span>
+                        <span class="tag tag-css">CSS</span>
+                        <span class="tag tag-js">JavaScript</span>
+                    </div>
+                    <div class="project-actions-row">
+                        <button class="view-project-btn" data-project="pglife">View Details</button>
+                        <a href="https://github.com/Ayushirai05/pglife" target="_blank" class="project-detail-link">
+                            <i class="fab fa-github"></i> Project Link
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card" data-aos="fade-up" data-aos-delay="400">
+                <img src="assets/images/codekaro/1.png" alt="Codekaro Screenshot" class="project-img">
+                <div class="project-info">
+                    <h3>Codekaro Assignments</h3>
+                    <p>Collection of complex responsive web components and an Airbnb-style clone UI.</p>
+                    <div class="tech-tags">
+                        <span class="tag tag-html">HTML</span>
+                        <span class="tag tag-css">CSS</span>
+                        <span class="tag tag-design">Figma/Canva</span>
+                    </div>
+                    <div class="project-actions-row">
+                        <button class="view-project-btn" data-project="codekaro">View Details</button>
+                        <a href="https://github.com/Ayushirai05/codekaro-assignments" target="_blank" class="project-detail-link">
+                            <i class="fab fa-github"></i> Project Link
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="content-section gradient-bg contact-section">
+        <h2 data-aos="zoom-in" data-aos-duration="1000">Get In Touch</h2>
+        <div class="contact-details" data-aos="fade-up" data-aos-delay="200">
+            <p class="contact-prompt">I'm currently seeking internship opportunities and challenging full-time roles. Let's build something amazing together!</p>
+            
+            <div class="contact-item">
+                <i class="fas fa-envelope icon-large"></i>
+                <a href="mailto:ayushirai1263@gmail.com">ayushirai1263@gmail.com</a>
+            </div>
+            
+            <div class="contact-item">
+                <i class="fab fa-linkedin icon-large"></i>
+                <a href="https://linkedin.com/in/ayushi-rai-191913238" target="_blank">linkedin.com/in/ayushi-rai-191913238</a>
+            </div>
+            
+            <div class="contact-item">
+                <i class="fab fa-github icon-large"></i>
+                <a href="https://github.com/Ayushirai05" target="_blank">github.com/Ayushirai05</a>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <p>&copy; 2025 Ayushi Rai. Designed & Developed with Passion.</p>
+    </footer>
+
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div id="modal-body">
+                </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            offset: 120, 
+            delay: 0, 
+            duration: 800, 
+            easing: 'ease-in-out', 
+            once: true, 
+        });
+    </script>
+    <script src="scripts.js"></script>
+</body>
+</html>
